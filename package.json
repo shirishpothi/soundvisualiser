@@ -40,7 +40,7 @@
     "serve": "^14.2.5"
   },
   "devDependencies": {
-    "eslint": "^8.57.0",
+    "eslint": "^9.39.1",
     "prettier": "^3.7.3",
     "@lhci/cli": "^0.15.1",
     "html-validate": "^10.4.0"
