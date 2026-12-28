@@ -37,7 +37,7 @@
     "url": "https://github.com/shirishpothi/soundvisualiser/issues"
   },
   "dependencies": {
-    "serve": "^14.2.5"
+    "serve": "^14.2.8"
   },
   "devDependencies": {
     "eslint": "^9.39.1",
