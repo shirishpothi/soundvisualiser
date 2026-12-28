@@ -41,7 +41,7 @@ jobs:
       continue-on-error: true
 
     - name: Run Lighthouse CI
-      uses: treosh/lighthouse-ci-action@v12
+      uses: treosh/lighthouse-ci-action@v13
       with:
         configPath: './config/lighthouserc.json'
         uploadArtifacts: true
